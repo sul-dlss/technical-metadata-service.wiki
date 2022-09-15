@@ -27,4 +27,4 @@ _config/retro_sidekiq.yml_
   - retro
 ```
 
-For puppet configuration, see https://github.com/sul-dlss/puppet/blob/9ed5921ad8e9a39147c1789c038b11cfdb885ee9/hieradata/node/dor-techmd-worker-prod-a.stanford.edu.eyaml
+For puppet configuration, see https://github.com/sul-dlss/puppet/blob/9ed5921ad8e9a39147c1789c038b11cfdb885ee9/hieradata/node/dor-techmd-worker-prod-b.stanford.edu.eyaml
